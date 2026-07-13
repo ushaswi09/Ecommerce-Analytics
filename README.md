@@ -4,7 +4,6 @@
 ![SQLite](https://img.shields.io/badge/SQLite-Database-green)
 ![Power BI](https://img.shields.io/badge/PowerBI-Dashboard-yellow)
 ![Machine Learning](https://img.shields.io/badge/MachineLearning-RandomForest-orange)
-![License](https://img.shields.io/badge/License-MIT-red)
 
 A production-style end-to-end analytics pipeline that transforms raw e-commerce transactions into business insights and predictive customer intelligence using **SQL, Python, Power BI, and Machine Learning**.
 

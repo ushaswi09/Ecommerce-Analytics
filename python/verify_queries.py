@@ -3,7 +3,7 @@ import sqlite3
 def format_row(row, widths):
     return " | ".join(str(val).ljust(w) for val, w in zip(row, widths))
 
-def run_verification(db_path="ecommerce.db", queries_path="queries.sql"):
+def run_verification(db_path="ecommerce.db", queries_path="sql/queries.sql"):
     print("Connecting to database...")
     conn = sqlite3.connect(db_path)
     cursor = conn.cursor()
